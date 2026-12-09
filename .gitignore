@@ -1,0 +1,5 @@
+node_modules/
+data/upstreams.json
+data/prompt.txt
+data/prompts/*
+!data/prompts/.gitkeep
